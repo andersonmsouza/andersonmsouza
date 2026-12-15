@@ -58,6 +58,6 @@ Transformo dados de negócio em decisões e trabalho repetitivo em fluxos automa
 - **[SuperRH Intelligence](https://github.com/andersonmsouza/superrh-intelligence):** plataforma de recrutamento com banco de talentos, vagas por unidade e análise de currículos com apoio de IA. A decisão final é sempre humana.
 - **[Portfólio](https://portfolio-eta-ivory-47.vercel.app):** meus projetos de análise de dados, dashboards e IA.
 
-**Contato:** [LinkedIn](https://www.linkedin.com/in/andersonmendessouza-python)
+**Contato:** [LinkedIn](https://www.linkedin.com/in/anderson-mendes-souza-python/)
 
 </details>
