@@ -4,7 +4,7 @@
 
 I turn business data into decisions and repetitive work into automated workflows. I have 7+ years of experience as a data analyst, working with Python, SQL and n8n, and I now design end-to-end AI solutions: from data ingestion and LLM analysis to the web app people actually use.
 
-🌎 Based in Brazil · Open to remote roles · Portuguese (native), English and French (advanced)
+🌎 Based in Brazil · Open to remote, hybrid or on-site roles · Portuguese (native), English and French (basic to intermediate)
 
 ---
 
