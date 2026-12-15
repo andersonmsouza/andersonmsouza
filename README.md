@@ -40,7 +40,7 @@ My personal portfolio, with data analysis, dashboards and AI projects.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/andersonmendessouza-python) · [Portfolio](https://portfolio-eta-ivory-47.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/anderson-mendes-souza-python/) · [Portfolio](https://portfolio-eta-ivory-47.vercel.app)
 
 ---
 
